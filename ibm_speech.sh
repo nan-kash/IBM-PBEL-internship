@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 
-# Replace these placeholders with your own IBM Cloud credentials before running
-TTS_API_KEY="YOUR_TTS_API_KEY"
-TTS_URL="YOUR_TTS_URL"
+
+TTS_API_KEY="A6PfUL0rgT4sZlLV3HIxvtV_D2W8KXGWbI1982OHIwCT"
+TTS_URL="https://api.au-syd.text-to-speech.watson.cloud.ibm.com/instances/98413851-9c9e-47d2-827d-542d72968a3a"
 
 # Text to Speech -> saves WAV audio
-curl -X POST -u "apikey:${TTS_API_KEY}" \
+curl -X POST -u "apikey:${A6PfUL0rgT4sZlLV3HIxvtV_D2W8KXGWbI1982OHIwCT}" \
   --header "Content-Type: application/json" \
   --header "Accept: audio/wav" \
   --data '{"text":"Testing IBM Text to Speech for my PBEL internship."}' \
   --output audio/tts_output.wav \
-  "${TTS_URL}/v1/synthesize?voice=en-US_MichaelV3Voice"
+  "${https://api.au-syd.text-to-speech.watson.cloud.ibm.com/instances/98413851-9c9e-47d2-827d-542d72968a3a}/v1/synthesize?voice=en-US_MichaelV3Voice"
