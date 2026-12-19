@@ -41,7 +41,7 @@ Steps to login in Cognitive AI-
 2. Verify your active account, resource group (e.g., `Default`), and target region on the dashboard.
 3. Optional CLI check on macOS (`zsh`): run `ibmcloud login` (or `ibmcloud login --sso`), then verify your target environment with `ibmcloud target`.
 
-(<<img width="1470" height="846" alt="Screenshot 2026-12-19 at 12 42 08 PM" src="https://github.com/user-attachments/assets/312e30ad-df62-450b-8be7-9b01db3ebc65" />
+(<img width="1470" height="846" alt="Screenshot 2026-12-19 at 12 42 08 PM" src="https://github.com/user-attachments/assets/312e30ad-df62-450b-8be7-9b01db3ebc65" />
 
 
 ## 3. IBM Watson Text to Speech
