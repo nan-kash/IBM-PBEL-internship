@@ -1,3 +1,5 @@
+# Accessing IBM Cloud
+
 IBM Cloud is IBM’s enterprise cloud computing platform that supports public, hybrid, and multicloud deployments, combining infrastructure (compute, storage, networking), platform services, AI, automation, and strong security and compliance controls. It lets developers build, deploy, and manage applications using services like containers (Kubernetes / Red Hat OpenShift), serverless computing, Watson AI APIs (such as Text to Speech and Speech to Text), and managed databases.
 
 Procedure to access IBM cloud follows through Cognitive AI account.
