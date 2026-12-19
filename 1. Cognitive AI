@@ -1,1 +1,11 @@
-hi
+1. Cognitive AI Overview
+
+Cognitive AI systems simulate human-like perception and reasoning—understanding speech, text, and context—by combining machine learning, natural language processing (NLP), and cloud APIs. In this internship, Cognitive AI was applied using IBM Watson speech services to convert text into natural audio (Text to Speech) and transcribe spoken audio back into structured JSON (Speech to Text).
+
+Steps to login in Cognitive AI-
+
+Register using email id.
+Add a password ( 12 characters long with a number).
+Create an account.
+
+(<img 
