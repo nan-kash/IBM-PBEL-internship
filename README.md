@@ -27,6 +27,14 @@ This repository documents my IBM PBEL internship step by step—from Cognitive A
 
 Cognitive AI systems simulate human-like perception and reasoning—understanding speech, text, and context—by combining machine learning, natural language processing (NLP), and cloud APIs. In this internship, Cognitive AI was applied using **IBM Watson** speech services to convert text into natural audio (Text to Speech) and transcribe spoken audio back into structured JSON (Speech to Text).
 
+Steps to login in Cognitive AI-
+1. Register using email id.
+2. Add a password ( 12 characters long with a number).
+3. Create an account.
+
+(<img width="1470" height="840" alt="Screenshot 2026-12-19 at 12 51 23 PM" src="https://github.com/user-attachments/assets/50cb63bb-f4aa-42f8-8e50-998906c2f4b3" />  
+
+
 ## 2. Accessing IBM Cloud
 
 1. Go to [cloud.ibm.com](https://cloud.ibm.com) and sign in with your IBMid.
