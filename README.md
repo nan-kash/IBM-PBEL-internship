@@ -9,7 +9,7 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 ## Table of Contents
 
 1. [Cognitive AI Overview](./1.%20Cognitive%20AI.md)
-2. [Accessing IBM Cloud](docs/02-ibm-cloud-access.md)
+2. [Accessing IBM Cloud Overview](./1.%20Accessing%20IBM%Cloud.md)
 3. [IBM Watson Text to Speech](text-to-speech/README.md)
 4. [IBM Watson Speech to Text](speech-to-text/README.md)
 5. [Creating an IBM Cloudant Instance](docs/03-cloudant-setup.md)
