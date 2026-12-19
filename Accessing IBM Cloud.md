@@ -11,7 +11,9 @@ Procedure to access IBM cloud follows through Cognitive AI account.
 
 <img width="1470" height="842" alt="Screenshot 2026-12-19 at 1 00 12 PM" src="https://github.com/user-attachments/assets/38ea2aab-296f-4bdf-b668-d144cfed7999" />
 
-<img width="1470" height="956" alt="Screenshot 2026-12-19 at 1 00 04 PM" src="https://github.com/user-attachments/assets/fb1696db-9ee1-4d23-8e40-8297954116fa" />
+
+<img width="1470" height="844" alt="Screenshot 2026-12-19 at 2 45 56 PM" src="https://github.com/user-attachments/assets/b1c57aa4-bb55-421a-b57a-96c089679f32" />
+
 
 <img width="1344" height="761" alt="ibm cloud feature code" src="https://github.com/user-attachments/assets/4dc925ea-9924-4265-b9fc-984e37f2b890" />
 
