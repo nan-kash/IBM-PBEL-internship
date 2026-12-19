@@ -3,25 +3,18 @@
 **Intern:** Nandini Kashyap  
 **Program:** IBM Project-Based Experiential Learning (PBEL) Virtual Internship (via AKTU Skills Network / NASSCOM)  
 **Focus:** Cognitive AI, IBM Cloud, Watson Text to Speech & Speech to Text, IBM Cloudant, and Postman API Testing  
-**Repository:** `nan-kash/IBM-PBEL-internship`
 
-This repository documents my IBM PBEL internship step by step—from Cognitive AI concepts and IBM Cloud setup to Watson speech services, IBM Cloudant NoSQL databases, and verifying database/document APIs in Postman.
+This repository documents my IBM PBEL internship step by step. Select a topic below to view the detailed guide, commands, and screenshots.
 
 ## Table of Contents
 
-- [1. Cognitive AI Overview](#1-cognitive-ai-overview)
-- [2. Accessing IBM Cloud](#2-accessing-ibm-cloud)
-- [3. IBM Watson Text to Speech](#3-ibm-watson-text-to-speech)
-- [4. IBM Watson Speech to Text](#4-ibm-watson-speech-to-text)
-- [5. Creating an IBM Cloudant Instance](#5-creating-an-ibm-cloudant-instance)
-- [6. Creating a Database & Documents in Cloudant](#6-creating-a-database--documents-in-cloudant)
-  - [6.1 Creating a Database](#61-creating-a-database)
-  - [6.2 Creating Documents](#62-creating-documents)
-- [7. Implementing & Testing Cloudant in Postman](#7-implementing--testing-cloudant-in-postman)
-  - [7.1 Step 1: Generate an IBM IAM Access Token](#71-step-1-generate-an-ibm-iam-access-token)
-  - [7.2 Step 2: Run Database Requests in Postman](#72-step-2-run-database-requests-in-postman)
-  - [7.3 Step 3: Run Document Requests in Postman](#73-step-3-run-document-requests-in-postman)
-- [8. Security Notes](#8-security-notes)
+1. [Cognitive AI Overview](docs/01-cognitive-ai.md)
+2. [Accessing IBM Cloud](docs/02-ibm-cloud-access.md)
+3. [IBM Watson Text to Speech](text-to-speech/README.md)
+4. [IBM Watson Speech to Text](speech-to-text/README.md)
+5. [Creating an IBM Cloudant Instance](docs/03-cloudant-setup.md)
+6. [Creating a Database & Documents in Cloudant](docs/04-cloudant-db-and-docs.md)
+7. [Implementing & Testing Cloudant in Postman](docs/05-postman-testing.md)
 
 ## 1. Cognitive AI Overview
 
