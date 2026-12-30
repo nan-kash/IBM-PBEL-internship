@@ -15,7 +15,7 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 | 4 | Watson Speech to Text | Transcribed `.flac` audio to JSON via `/v1/recognize` | [View Guide](./4.Speech-to-Text.md) |
 | 5 | Cloudant Instance | Provisioned IBM Cloudant (IAM + legacy credentials) | [View Guide](./5.Creating%20an%20IBM%20Cloud%20Instance.md) |
 | 6 | Cloudant DB & Docs | Created `nandinikashyap1` DB and added structured JSON documents | [View Guide](./6.Creating%20Database%20and%20Documents.md) |
-| 7 | Postman API Testing | Generated IAM Bearer token and tested `GET` / `POST` endpoints | [View Guide[View Guide](./7.Postman%20API%20Testing.md)
+| 7 | Postman API Testing | Generated IAM Bearer token and tested `GET` / `POST` endpoints | [View Guide](./7.Postman%20API%20Testing.md)
 
 
 # Accessing IBM Cloud
