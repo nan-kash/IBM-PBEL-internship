@@ -7,14 +7,15 @@
 This repository documents my IBM PBEL internship step by step. Select a topic below to view the detailed guide, commands, and screenshots.
 
 ## Table of Contents
-
-1. [Cognitive AI Overview](./1.%20Cognitive%20AI.md)
-2. [Accessing IBM Cloud](./Accessing%20IBM%20Cloud.md)
-3. [IBM Watson Text to Speech](text-to-speech/README.md)
-4. [IBM Watson Speech to Text](speech-to-text/README.md)
-5. [Creating an IBM Cloudant Instance](docs/03-cloudant-setup.md)
-6. [Creating a Database & Documents in Cloudant](docs/04-cloudant-db-and-docs.md)
-7. [Implementing & Testing Cloudant in Postman](docs/05-postman-testing.md)
+| # | Topic | What I Did | Guide |
+| :- | :--- | :--- | :--- |
+| 1 | Cognitive AI | Explored Cognitive AI concepts & redeemed IBM Cloud feature code | [View Guide](./1.%20Cognitive%20AI.md) |
+| 2 | IBM Cloud Access | Set up IBM Cloud account and navigated Resource List | [View Guide](./2.Accessing%20IBM%20Cloud.md) |
+| 3 | Watson Text to Speech | Synthesized WAV audio from text using `curl` and `en-US_MichaelV3Voice` | [View Guide](./3.%20Text-to-speech.md) |
+| 4 | Watson Speech to Text | Transcribed `.flac` audio to JSON via `/v1/recognize` | [View Guide](./4.Speech-to-Text.md) |
+| 5 | Cloudant Instance | Provisioned IBM Cloudant (IAM + legacy credentials) | [View Guide](./5.Creating%20an%20IBM%20Cloud%20Instance.md) |
+| 6 | Cloudant DB & Docs | Created `nandinikashyap1` DB and added structured JSON documents | [View Guide](./6.Creating%20Database%20and%20Documents.md) |
+| 7 | Postman API Testing | Generated IAM Bearer token and tested `GET` / `POST` endpoints | [View Guide](./7.Implementing%20%26%20Testing%20Cloudant%20API%20with%20Postman.md) |
 
 # Accessing IBM Cloud
 
