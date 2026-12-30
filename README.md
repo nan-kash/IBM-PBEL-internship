@@ -22,5 +22,9 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 
 # IBM Text to Speech
 
+<img width="865" height="490" alt="Screenshot 2026-12-22 at 11 20 43 AM" src="https://github.com/user-attachments/assets/47a90572-191e-410c-9336-a9e611c770f8" />
+
+# IBM Speech to Text
+
 
 
