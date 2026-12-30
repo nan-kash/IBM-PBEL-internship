@@ -16,6 +16,11 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 6. [Creating a Database & Documents in Cloudant](docs/04-cloudant-db-and-docs.md)
 7. [Implementing & Testing Cloudant in Postman](docs/05-postman-testing.md)
 
-#Accessing IBM Cloud
+# Accessing IBM Cloud
+
+<img width="1469" height="832" alt="Screenshot 2026-12-19 at 2 41 57 PM" src="https://github.com/user-attachments/assets/ac5633b9-f870-4dd4-ae0f-649f36fbeb19" />
+
+# IBM Text to Speech
+
 
 
