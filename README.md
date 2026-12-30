@@ -30,6 +30,10 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 
 # Creating a IBM Cloud instance
 
+<img width="1470" height="838" alt="Screenshot 2026-12-23 at 1 48 30 PM" src="https://github.com/user-attachments/assets/c6be279b-71fc-46f0-b385-b524af21ba4c" />
+
+# Implementing & Testing Databases in Postman
+
 
 
 
