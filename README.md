@@ -53,4 +53,9 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 
 # Docker & Kubernetes (Minikubes)
 
-
+<img width="1470" height="956" alt="Screenshot 2027-01-01 at 2 40 03 PM" src="https://github.com/user-attachments/assets/68ad63c5-1c0a-4ec6-a69e-7141c7685b6e" />
+<img width="1470" height="956" alt="Screenshot 2027-01-01 at 1 38 49 PM" src="https://github.com/user-attachments/assets/812c7413-fb67-42ad-807e-9aeda07e70a7" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/dfca996c-4f09-4130-8094-b2a7f896d457" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/34c9f053-2320-4499-b7da-47cd61cb2f34" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/cc9e217b-2677-45c6-9635-a56ddfdd9afb" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/1a505119-a35b-4f06-89c1-116541c586d4" />
