@@ -19,7 +19,8 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 | 8 | Docker & Kubernetes (Minikube) | Containerized a Node.js Express app (`doodle:latest` on port 7000), deployed it to Minikube via `k8s-doodle.yaml`, and verified the `NodePort` service | [View Guide](./8.Docker%20&%20Kubernets%20%28Minikube%29.md) |
 | 9 | IBM Cloud CLI | Installed and authenticated `ibmcloud` CLI on macOS (`zsh`) via SSO, targeted region (`au-syd`), and configured resource group context | [View Guide](./9.IBM%20Cloud%20CLI.md) |
 | 10 | IBM Cloud Container Registry | Installed the `container-registry` plug-in, created `green` namespace in `au-syd`, tagged `grapes`, and pushed to `au.icr.io` | [View Guide](./10.IBM%20Cloud%20Container%20Registry.md) |
-| 11 | IBM Cloud Code Engine | Installed the `code-engine` plug-in, created a project, and deployed the containerized `minusplus-app` on port `7000` with a public HTTPS URL | [View Guide](./11.%20IBM%20Cloud%20Code%20Engine.md) |
+| 11 | IBM Cloud Code Engine | Installed the `code-engine` plug-in, created a project, and deployed the containerized `grapes-app` on port `7000` with a public HTTPS URL | [View Guide](./11.IBM%20Cloud%20Code%20Engine.md) |
+
 
 
 
