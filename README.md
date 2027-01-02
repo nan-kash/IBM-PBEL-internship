@@ -17,6 +17,9 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 | 6 | Cloudant DB & Docs | Created `nandinikashyap1` DB and added structured JSON documents | [View Guide](./6.Creating%20Database%20and%20Documents.md) |
 | 7 | Postman API Testing | Generated IAM Bearer token and tested `GET` / `POST` endpoints | [View Guide](./7.Postman%20API%20Testing.md)
 | 8 | Docker & Kubernetes (Minikube) | Containerized a Node.js Express app (`doodle:latest` on port 7000), deployed it to Minikube via `k8s-doodle.yaml`, and verified the `NodePort` service | [View Guide](./8.Docker%20&%20Kubernets%20%28Minikube%29.md) |
+9. [IBM Cloud CLI](./9.%20IBM%20Cloud%20CLI.md)
+10. [IBM Cloud Container Registry](./10.%20IBM%20Cloud%20Container%20Registry.md)
+11. [IBM Cloud Code Engine](./11.%20IBM%20Cloud%20Code%20Engine.md)
 
 
 
@@ -59,3 +62,21 @@ This repository documents my IBM PBEL internship step by step. Select a topic be
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/34c9f053-2320-4499-b7da-47cd61cb2f34" />
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/cc9e217b-2677-45c6-9635-a56ddfdd9afb" />
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/1a505119-a35b-4f06-89c1-116541c586d4" />
+
+# IBM Cloud CLI
+
+<img width="1655" height="950" alt="image" src="https://github.com/user-attachments/assets/5f2b5281-8260-4419-b68e-fd0c6876c75d" />
+
+# IBM Cloud Container Registry
+
+<img width="2939" height="1678" alt="image" src="https://github.com/user-attachments/assets/a14e309c-8bb9-4774-9b84-ec91d1390355" />
+
+# IBM Cloud Code Engine
+
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/7004e22b-67a7-499b-a9c7-f1665cf44ca2" />
+
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/414ad61d-6a2d-4735-ba8f-8863a2359256" />
+
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/7a3692d6-5998-429b-b363-ebeb93e77c50" />
+
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/e00bc5a3-14a6-453c-88a5-2eedc9abbd32" />
